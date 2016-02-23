@@ -32,8 +32,8 @@ This is basic template which will give you an idea about maven, springs, git hub
 ### How to build the project
 + Open command prompt and Go to the git directory location where you have checked out the project
 Issue following commands.
-     mvn -e clean
-     mvn -e clean package
+     
+     "mvn -e clean package"
 + check the log on your cmd screen. It will generate a war file in TARGET directory.
 + Deploy the war file on tomcat and use this URL to check the  output
       http://localhost:8080/powerDistribution
@@ -57,3 +57,4 @@ Either you can do this through Eclipse ot Git Bash
        git push origin master      (used to push the changes)
 
 
+**Note:- Please use this as a reference for all future project setup **
