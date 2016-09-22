@@ -52,9 +52,9 @@ Either you can do this through Eclipse ot Git Bash
 + Open git bash which you have downloaded installed on your system as mentioned in prerequisite section.
 + Navigate to your project git directory where you have checked out the project. Use the following commands.
         
-       git pull origin master  (used to pull other developer's change) 
-       git commit -m "specify your commit message here"     (used to commit your changes to local repo)
-       git push origin master      (used to push the changes)
+      + git pull origin master  (used to pull other developer's change) 
+      + git commit -m "specify your commit message here"     (used to commit your changes to local repo)
+      + git push origin master      (used to push the changes)
 
 
 **Note:- Please use this as a reference for all future project setup **
